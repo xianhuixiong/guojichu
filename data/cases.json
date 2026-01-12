@@ -1,0 +1,193 @@
+[
+  {
+    "id": "case-eu-google-shopping-2017",
+    "jurisdiction": "European Union",
+    "authority": "European Commission",
+    "title": "Google Search (Shopping) – abuse of dominance",
+    "titleZh": "谷歌搜索（购物）案：滥用市场支配地位",
+    "caseNumber": "AT.39740",
+    "decisionDate": "2017-06-27",
+    "conductType": "Abuse of dominance",
+    "industry": "Online search / comparison shopping",
+    "parties": [
+      "Google"
+    ],
+    "outcomeZh": "认定谷歌在一般搜索市场占支配地位并滥用地位，通过在搜索结果中系统性优待自家购物比较服务、压制竞争对手；作出制止决定并处以罚款（金额见官方通报）。",
+    "penalty": "Administrative fine (see source)",
+    "remediesZh": "要求停止违法行为并在一定期限内实现对竞争对手服务的平等待遇（具体遵从方式以官方决定为准）。",
+    "significanceZh": "欧盟数字平台竞争执法标志性案件之一，为平台自我优待（self-preferencing）问题提供重要实践参考。",
+    "sourceUrl": "https://ec.europa.eu/commission/presscorner/detail/en/IP_17_1784",
+    "attachments": [
+      {
+        "label": "Case page (EC)",
+        "url": "https://competition-policy.ec.europa.eu/antitrust/cases/at-39740_en"
+      }
+    ],
+    "tags": [
+      "EU",
+      "abuse of dominance",
+      "digital economy"
+    ],
+    "related": {
+      "laws": [
+        "law-eu-tfeu-101-102"
+      ],
+      "organizations": [
+        "org-oecd-competition"
+      ]
+    },
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "case-eu-qualcomm-exclusivity-2018",
+    "jurisdiction": "European Union",
+    "authority": "European Commission",
+    "title": "Qualcomm – exclusivity payments",
+    "titleZh": "高通案：排他性付款安排（独家/排他）",
+    "caseNumber": "AT.40220",
+    "decisionDate": "2018-01-24",
+    "conductType": "Abuse of dominance",
+    "industry": "Semiconductors (baseband chipsets)",
+    "parties": [
+      "Qualcomm",
+      "Apple (context)"
+    ],
+    "outcomeZh": "欧盟委员会认定高通向重要客户提供排他性付款以排除竞争，对其作出制止决定并处以罚款（金额见官方通报）。",
+    "penalty": "Administrative fine (see source)",
+    "remediesZh": "要求停止相关排他性安排并避免再犯（具体以决定为准）。",
+    "significanceZh": "体现对排他性折扣/忠诚折扣在高技术市场中的竞争影响评估。",
+    "sourceUrl": "https://ec.europa.eu/commission/presscorner/detail/en/IP_18_421",
+    "attachments": [
+      {
+        "label": "Case page (EC)",
+        "url": "https://competition-policy.ec.europa.eu/antitrust/cases/at-40220_en"
+      }
+    ],
+    "tags": [
+      "EU",
+      "abuse of dominance",
+      "exclusivity"
+    ],
+    "related": {
+      "laws": [
+        "law-eu-tfeu-101-102"
+      ],
+      "organizations": []
+    },
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "case-eu-microsoft-2004",
+    "jurisdiction": "European Union",
+    "authority": "European Commission",
+    "title": "Microsoft – interoperability & tying (Windows Media Player)",
+    "titleZh": "微软案：互操作信息与搭售（Windows Media Player）",
+    "caseNumber": "COMP/C-3/37.792 (Microsoft)",
+    "decisionDate": "2004-03-24",
+    "conductType": "Abuse of dominance",
+    "industry": "Software (PC operating systems / media players / servers)",
+    "parties": [
+      "Microsoft"
+    ],
+    "outcomeZh": "欧盟委员会认定微软存在滥用支配地位行为（涉及互操作信息披露与搭售等），作出制止决定并处以罚款（金额见官方通报）。",
+    "penalty": "Administrative fine (see source)",
+    "remediesZh": "要求提供互操作信息，并就捆绑销售等采取纠正措施（具体以决定为准）。",
+    "significanceZh": "传统软件平台反垄断执法的里程碑案例，对互操作与搭售分析具有示范意义。",
+    "sourceUrl": "https://ec.europa.eu/commission/presscorner/detail/en/IP_04_382",
+    "attachments": [
+      {
+        "label": "Case summary (EC, general)",
+        "url": "https://competition-policy.ec.europa.eu/antitrust/cases_en"
+      }
+    ],
+    "tags": [
+      "EU",
+      "abuse of dominance",
+      "interoperability",
+      "tying"
+    ],
+    "related": {
+      "laws": [
+        "law-eu-tfeu-101-102"
+      ],
+      "organizations": []
+    },
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "case-us-microsoft-2002-final-judgment",
+    "jurisdiction": "United States",
+    "authority": "U.S. DOJ (civil case) / Federal courts",
+    "title": "United States v. Microsoft – Final Judgment",
+    "titleZh": "美国诉微软案：最终判决（民事救济）",
+    "caseNumber": "U.S. v. Microsoft (antitrust)",
+    "decisionDate": "2002-11-01",
+    "conductType": "Monopolization / exclusionary conduct",
+    "industry": "Software (PC operating systems / browsers)",
+    "parties": [
+      "Microsoft",
+      "United States and Plaintiff States (context)"
+    ],
+    "outcomeZh": "法院在反垄断案件中对微软相关行为作出裁判并确定行为性救济框架（具体内容以判决文本为准）。",
+    "penalty": "Behavioral remedies (see source)",
+    "remediesZh": "包括信息披露、接口与协议安排、合规机制等（以判决为准）。",
+    "significanceZh": "对平台捆绑、排他行为与救济设计具有重要参考价值。",
+    "sourceUrl": "https://www.justice.gov/atr/us-v-microsoft-courts-findings-fact-conclusions-law-and-final-judgment",
+    "attachments": [
+      {
+        "label": "DOJ case index (Microsoft)",
+        "url": "https://www.justice.gov/atr/us-v-microsoft-courts-findings-fact-conclusions-law-and-final-judgment"
+      }
+    ],
+    "tags": [
+      "US",
+      "monopolization",
+      "platform"
+    ],
+    "related": {
+      "laws": [
+        "law-us-sherman-act-1890"
+      ],
+      "organizations": []
+    },
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "case-uk-meta-giphy-2022",
+    "jurisdiction": "United Kingdom",
+    "authority": "Competition and Markets Authority",
+    "title": "Meta / Giphy merger – final report",
+    "titleZh": "Meta收购Giphy并购案：CMA最终报告/决定",
+    "caseNumber": "Meta/Giphy merger inquiry",
+    "decisionDate": "2022-11-29",
+    "conductType": "Merger control",
+    "industry": "Digital advertising / social media / GIF platform",
+    "parties": [
+      "Meta (Facebook)",
+      "Giphy"
+    ],
+    "outcomeZh": "CMA对并购交易进行竞争评估并作出最终决定（包括可能的剥离等救济安排，具体以官方文件为准）。",
+    "penalty": "Merger remedy / divestiture (see source)",
+    "remediesZh": "对交易施加结构性或行为性补救（以最终报告为准）。",
+    "significanceZh": "体现数字市场并购审查中对潜在竞争与数据/广告生态影响的关注。",
+    "sourceUrl": "https://www.gov.uk/government/publications/meta-giphy-merger-inquiry-final-report",
+    "attachments": [
+      {
+        "label": "CMA case page (search)",
+        "url": "https://www.gov.uk/cma-cases/facebook-giphy-merger-inquiry"
+      }
+    ],
+    "tags": [
+      "UK",
+      "merger control",
+      "digital economy"
+    ],
+    "related": {
+      "laws": [
+        "law-uk-enterprise-act-2002-part3"
+      ],
+      "organizations": []
+    },
+    "updatedAt": "2026-01-12"
+  }
+]

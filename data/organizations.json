@@ -1,0 +1,94 @@
+[
+  {
+    "id": "org-oecd-competition",
+    "name": "Organisation for Economic Co-operation and Development – Competition Committee",
+    "nameZh": "经济合作与发展组织（OECD）竞争委员会",
+    "abbreviation": "OECD Competition Committee",
+    "type": "International organization (intergovernmental)",
+    "website": "https://www.oecd.org/en/topics/sub-issues/competition.html",
+    "mandateZh": "围绕竞争政策与执法开展同行评议、政策对话与研究，发布推荐、报告与数据统计。",
+    "cooperationZh": [
+      "组织竞争委员会会议与圆桌讨论（Roundtables）",
+      "发布竞争趋势、政策建议与研究报告"
+    ],
+    "keyDocuments": [
+      {
+        "label": "Competition topic hub",
+        "url": "https://www.oecd.org/en/topics/sub-issues/competition.html"
+      },
+      {
+        "label": "A Decade of OECD Competition Trends (2015–2024)",
+        "url": "https://www.oecd.org/en/publications/a-decade-of-oecd-competition-trends-data-and-insights_05021ff2-en.html"
+      }
+    ],
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/competition.html",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "org-apec-cplg",
+    "name": "APEC – Competition Policy and Law Group",
+    "nameZh": "亚太经合组织（APEC）竞争政策与法律工作组",
+    "abbreviation": "APEC CPLG",
+    "type": "Regional economic forum mechanism",
+    "website": "https://www.apec.org/groups/committee-on-trade-and-investment/competition-policy-and-law-group",
+    "mandateZh": "推动APEC成员在竞争政策与法律领域开展对话、能力建设与经验交流，促进区域市场开放与公平竞争。",
+    "cooperationZh": [
+      "定期会议与能力建设项目（培训、研讨会、研究）",
+      "围绕数字经济、平台治理等议题开展政策交流"
+    ],
+    "keyDocuments": [
+      {
+        "label": "CPLG official page",
+        "url": "https://www.apec.org/groups/committee-on-trade-and-investment/competition-policy-and-law-group"
+      }
+    ],
+    "sourceUrl": "https://www.apec.org/groups/committee-on-trade-and-investment/competition-policy-and-law-group",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "org-unctad-competition",
+    "name": "UNCTAD – Competition and Consumer Policies Branch",
+    "nameZh": "联合国贸发会议（UNCTAD）竞争与消费者政策相关机制",
+    "abbreviation": "UNCTAD (Competition)",
+    "type": "United Nations body",
+    "website": "https://unctad.org/topic/competition-and-consumer-protection",
+    "mandateZh": "支持各国在竞争与消费者政策领域的能力建设、政策研究与多边对话（含会议与技术援助）。",
+    "cooperationZh": [
+      "举办联合国竞争与消费者保护会议等重要会议",
+      "发布研究报告并提供技术援助"
+    ],
+    "keyDocuments": [
+      {
+        "label": "Topic hub",
+        "url": "https://unctad.org/topic/competition-and-consumer-protection"
+      }
+    ],
+    "sourceUrl": "https://unctad.org/topic/competition-and-consumer-protection",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "org-icn",
+    "name": "International Competition Network",
+    "nameZh": "国际竞争网络（ICN）",
+    "abbreviation": "ICN",
+    "type": "Global network of competition agencies",
+    "website": "https://www.internationalcompetitionnetwork.org/",
+    "mandateZh": "面向竞争执法机构的国际网络，推动最佳实践、工作组合作与政策交流（非条约型机制）。",
+    "cooperationZh": [
+      "工作组产出（并购、卡特尔、单方行为等）",
+      "年会与专项会议"
+    ],
+    "keyDocuments": [
+      {
+        "label": "ICN site",
+        "url": "https://www.internationalcompetitionnetwork.org/"
+      },
+      {
+        "label": "Operational framework (events annex)",
+        "url": "https://www.internationalcompetitionnetwork.org/wp-content/uploads/2025/06/Annex-B-ICN-Events.pdf"
+      }
+    ],
+    "sourceUrl": "https://www.internationalcompetitionnetwork.org/",
+    "updatedAt": "2026-01-12"
+  }
+]

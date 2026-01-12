@@ -1,0 +1,337 @@
+[
+  {
+    "id": "agr-us-ec-competition-1991",
+    "title": "Agreement Between the Government of the United States of America and the Commission of the European Communities Regarding the Application of Their Competition Laws",
+    "titleZh": "美国政府与欧盟委员会《关于适用各自竞争法的合作协定》（1991）",
+    "type": "Bilateral Cooperation Agreement",
+    "parties": [
+      "United States",
+      "European Communities / European Commission"
+    ],
+    "signedDate": "1991-09-23",
+    "effectiveDate": "1991-09-23",
+    "status": "In force",
+    "coveredTopics": [
+      "Case notifications",
+      "Information exchange",
+      "Coordination",
+      "Comity"
+    ],
+    "languageOriginal": "English",
+    "summaryZh": "建立美欧在竞争法案件信息通报、执法协调与合作的制度框架，旨在提升执法效率并减少跨境案件冲突。",
+    "keyProvisionsZh": [
+      "案件通报与重要利益考量（comity）",
+      "一般信息交流与技术沟通",
+      "合作与协调机制（含并行调查沟通）",
+      "保密与信息使用限制"
+    ],
+    "sourceUrl": "https://eur-lex.europa.eu/eli/agree_internation/1995/145/oj/eng",
+    "attachments": [
+      {
+        "label": "DOJ text (HTML)",
+        "url": "https://www.justice.gov/atr/agreement-between-government-united-states-america-and-commission-european-communities-regarding"
+      },
+      {
+        "label": "US State Department PDF",
+        "url": "https://www.state.gov/wp-content/uploads/2023/03/91-923-European-Comms-Trade-Competition-Laws.pdf"
+      }
+    ],
+    "tags": [
+      "EU",
+      "US",
+      "cooperation",
+      "comity"
+    ],
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "agr-eu-us-positive-comity-1998",
+    "title": "Agreement Between the European Communities and the Government of the United States of America on the Application of Positive Comity Principles in the Enforcement of their Competition Laws",
+    "titleZh": "欧盟-美国《积极礼让原则（Positive Comity）协定》（1998）",
+    "type": "Bilateral Cooperation Agreement",
+    "parties": [
+      "United States",
+      "European Communities / European Union"
+    ],
+    "signedDate": "1998-06-04",
+    "effectiveDate": "1998-06-04",
+    "status": "In force",
+    "coveredTopics": [
+      "Positive comity referrals",
+      "Case cooperation",
+      "Avoiding conflicts"
+    ],
+    "languageOriginal": "English",
+    "summaryZh": "在1991合作协定基础上，细化“积极礼让”机制：一方可请求另一方对发生在其辖区内、影响请求方利益的反竞争行为优先采取执法行动，以提高跨境执法协同并减少冲突。",
+    "keyProvisionsZh": [
+      "适用范围与触发条件（跨境反竞争行为）",
+      "请求与响应程序、沟通渠道",
+      "考虑因素与例外情形",
+      "信息保密与使用限制"
+    ],
+    "sourceUrl": "https://eur-lex.europa.eu/eli/agree_internation/1998/386/oj/eng",
+    "attachments": [
+      {
+        "label": "FTC legal library page",
+        "url": "https://www.ftc.gov/legal-library/browse/cooperation-agreements/us-european-commission-enhanced-positive-comity-agreement"
+      }
+    ],
+    "tags": [
+      "EU",
+      "US",
+      "positive comity"
+    ],
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "agr-usmca-ch21-competition-2020",
+    "title": "USMCA Chapter 21 – Competition Policy",
+    "titleZh": "《美墨加协定（USMCA）》第21章：竞争政策",
+    "type": "FTA Competition Chapter",
+    "parties": [
+      "United States",
+      "Mexico",
+      "Canada"
+    ],
+    "signedDate": "2018-11-30",
+    "effectiveDate": "2020-07-01",
+    "status": "In force",
+    "coveredTopics": [
+      "Competition law & authority",
+      "Procedural fairness",
+      "SOE neutrality (related)",
+      "Cooperation"
+    ],
+    "languageOriginal": "English",
+    "summaryZh": "要求成员维持竞争法与执法机构，强调非歧视与程序公正，并鼓励就竞争政策与执法开展合作与信息交流。",
+    "keyProvisionsZh": [
+      "维持竞争法与执法机构（Article 21.1）",
+      "程序公正与透明度（适用时）",
+      "合作与政策交流（会议/联络点等）"
+    ],
+    "sourceUrl": "https://ustr.gov/sites/default/files/files/agreements/FTA/USMCA/Text/21_Competition_Policy.pdf",
+    "attachments": [
+      {
+        "label": "OAS SICE table of contents",
+        "url": "https://sice.oas.org/Trade/USMCA/USMCA_ToC_PDF_e.asp"
+      }
+    ],
+    "tags": [
+      "USMCA",
+      "FTA",
+      "competition chapter"
+    ],
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "agr-cptpp-ch16-competition-policy",
+    "title": "CPTPP (incorporating TPP) Chapter 16 – Competition Policy",
+    "titleZh": "《全面与进步跨太平洋伙伴关系协定（CPTPP）》第16章：竞争政策",
+    "type": "FTA Competition Chapter",
+    "parties": [
+      "CPTPP Parties"
+    ],
+    "signedDate": "2018-03-08",
+    "effectiveDate": "2018-12-30",
+    "status": "In force",
+    "coveredTopics": [
+      "Competition law & authority",
+      "Anticompetitive conduct",
+      "Due process",
+      "Cooperation"
+    ],
+    "languageOriginal": "English",
+    "summaryZh": "要求缔约方制定或维持竞争法与执法机构，处理反竞争行为，并就竞争政策执法开展合作与信息共享（在保密与法律允许范围内）。",
+    "keyProvisionsZh": [
+      "竞争法与执法机构设置",
+      "反竞争行为的执法与程序保障",
+      "合作与信息交流（联络点/会议等）"
+    ],
+    "sourceUrl": "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/cptpp/comprehensive-and-progressive-agreement-for-trans-pacific-partnership-text-and-resources",
+    "attachments": [
+      {
+        "label": "Canada consolidated TPP Chapter 16 (Competition Policy)",
+        "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/tpp-ptp/text-texte/16.aspx?lang=eng"
+      }
+    ],
+    "tags": [
+      "CPTPP",
+      "TPP",
+      "competition chapter"
+    ],
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "agr-rcep-ch13-competition",
+    "title": "RCEP Chapter 13 – Competition",
+    "titleZh": "《区域全面经济伙伴关系协定（RCEP）》第13章：竞争",
+    "type": "FTA Competition Chapter",
+    "parties": [
+      "RCEP Parties"
+    ],
+    "signedDate": "2020-11-15",
+    "effectiveDate": "2022-01-01",
+    "status": "In force",
+    "coveredTopics": [
+      "Competition laws",
+      "Appropriate measures",
+      "Regional cooperation",
+      "Transparency"
+    ],
+    "languageOriginal": "English",
+    "summaryZh": "强调缔约方通过维护竞争法律制度与采取适当措施应对反竞争行为，并在制度建设、能力建设与信息交流等方面推进区域合作。",
+    "keyProvisionsZh": [
+      "目标与基本原则（Article 13.1）",
+      "采取适当措施应对反竞争活动（Article 13.3）",
+      "合作（Article 13.4）与技术援助"
+    ],
+    "sourceUrl": "https://www.dfat.gov.au/sites/default/files/rcep-chapter-13.pdf",
+    "attachments": [
+      {
+        "label": "Full text (ASEAN PDF)",
+        "url": "https://asean.org/wp-content/uploads/2024/10/Regional-Comprehensive-Economic-Partnership-RCEP-Agreement-Full-Text.pdf"
+      }
+    ],
+    "tags": [
+      "RCEP",
+      "FTA",
+      "competition chapter"
+    ],
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "mou-us-china-antitrust-2011",
+    "title": "Memorandum of Understanding on Antitrust and Antimonopoly Cooperation (U.S.–China)",
+    "titleZh": "中美《反垄断/反限制竞争合作谅解备忘录》（2011）",
+    "type": "Bilateral MOU",
+    "parties": [
+      "U.S. DOJ Antitrust Division",
+      "U.S. Federal Trade Commission",
+      "NDRC (PRC)",
+      "MOFCOM (PRC)",
+      "SAIC (PRC)"
+    ],
+    "signedDate": "2011-07-27",
+    "effectiveDate": "2011-07-27",
+    "status": "In force (historical agencies listed in the text)",
+    "coveredTopics": [
+      "Communication framework",
+      "Capacity building",
+      "Policy dialogue",
+      "Confidentiality"
+    ],
+    "languageOriginal": "English / Chinese",
+    "summaryZh": "建立中美反垄断执法机构之间沟通与合作的框架，涵盖政策交流、能力建设、信息沟通与保密安排等（机构名称以签署时为准）。",
+    "keyProvisionsZh": [
+      "合作活动与工作计划安排",
+      "联络机制与例行沟通",
+      "保密与信息使用原则"
+    ],
+    "sourceUrl": "https://www.justice.gov/sites/default/files/atr/legacy/2011/07/27/273310.pdf",
+    "attachments": [
+      {
+        "label": "FTC cooperation agreement page",
+        "url": "https://www.ftc.gov/legal-library/browse/cooperation-agreements/us-china-memorandum-understanding-antitrust-antimonopoly-cooperation-english-chinese-version"
+      },
+      {
+        "label": "FTC press release (2011-07-27)",
+        "url": "https://www.ftc.gov/news-events/news/press-releases/2011/07/federal-trade-commission-department-justice-sign-antitrust-memorandum-understanding-chinese"
+      }
+    ],
+    "tags": [
+      "China",
+      "US",
+      "MOU",
+      "cooperation"
+    ],
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "guidance-mofcom-doj-ftc-merger-2011",
+    "title": "Guidance for Case Cooperation on Concentration of Undertakings (Merger) Cases (MOFCOM – DOJ/FTC)",
+    "titleZh": "《经营者集中案件合作指南》（商务部–美司法部/联邦贸易委员会，2011）",
+    "type": "Bilateral Practical Guidance",
+    "parties": [
+      "MOFCOM (PRC, at the time)",
+      "U.S. DOJ Antitrust Division",
+      "U.S. Federal Trade Commission"
+    ],
+    "signedDate": "2011-11-29",
+    "effectiveDate": "2011-11-29",
+    "status": "Historical guidance (for reference)",
+    "coveredTopics": [
+      "Merger case cooperation",
+      "Coordination",
+      "Confidentiality",
+      "Process alignment"
+    ],
+    "languageOriginal": "English",
+    "summaryZh": "在中美合作备忘录框架下，针对经营者集中审查案件提出可操作的沟通与协作做法，便于并行审查情形下的信息交流与程序协调。",
+    "keyProvisionsZh": [
+      "合作范围与触发情形（并行审查）",
+      "沟通方式（会议、电话、联络点）",
+      "保密与信息共享限制",
+      "时间节点与程序协调建议"
+    ],
+    "sourceUrl": "https://www.justice.gov/sites/default/files/atr/legacy/2011/11/29/277772.pdf",
+    "attachments": [
+      {
+        "label": "DOJ cooperation agreements index (context)",
+        "url": "https://www.justice.gov/atr/antitrust-cooperation-agreements"
+      }
+    ],
+    "tags": [
+      "China",
+      "US",
+      "merger",
+      "case cooperation"
+    ],
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "mou-us-india-antitrust-2012",
+    "title": "Memorandum of Understanding on Antitrust Cooperation (U.S.–India)",
+    "titleZh": "美印《反垄断合作谅解备忘录》（2012）",
+    "type": "Bilateral MOU",
+    "parties": [
+      "U.S. DOJ Antitrust Division",
+      "U.S. Federal Trade Commission",
+      "Ministry of Corporate Affairs (India)",
+      "Competition Commission of India"
+    ],
+    "signedDate": "2012-09-27",
+    "effectiveDate": "2012-09-27",
+    "status": "In force",
+    "coveredTopics": [
+      "Communication",
+      "Case cooperation (where appropriate)",
+      "Policy dialogue",
+      "Technical assistance"
+    ],
+    "languageOriginal": "English",
+    "summaryZh": "建立美印反垄断执法机构沟通合作框架，促进案件沟通、政策交流与能力建设合作。",
+    "keyProvisionsZh": [
+      "合作范围与联络机制",
+      "信息交流与保密",
+      "能力建设与经验分享"
+    ],
+    "sourceUrl": "https://www.justice.gov/sites/default/files/atr/legacy/2012/10/24/287457a.pdf",
+    "attachments": [
+      {
+        "label": "DOJ press release",
+        "url": "https://www.justice.gov/opa/pr/department-justice-and-federal-trade-commission-sign-memorandum-understanding-indian"
+      },
+      {
+        "label": "FTC legal library page",
+        "url": "https://www.ftc.gov/legal-library/browse/cooperation-agreements/us-india-memorandum-understanding"
+      }
+    ],
+    "tags": [
+      "India",
+      "US",
+      "MOU",
+      "cooperation"
+    ],
+    "updatedAt": "2026-01-12"
+  }
+]

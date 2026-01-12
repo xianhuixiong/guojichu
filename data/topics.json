@@ -1,0 +1,37 @@
+[
+  {
+    "id": "topic-cartel",
+    "name": "Cartels",
+    "nameZh": "卡特尔/垄断协议"
+  },
+  {
+    "id": "topic-abuse",
+    "name": "Abuse of dominance",
+    "nameZh": "滥用市场支配地位"
+  },
+  {
+    "id": "topic-merger",
+    "name": "Merger control",
+    "nameZh": "经营者集中/并购审查"
+  },
+  {
+    "id": "topic-international",
+    "name": "International cooperation",
+    "nameZh": "国际合作"
+  },
+  {
+    "id": "topic-digital",
+    "name": "Digital economy",
+    "nameZh": "数字经济"
+  },
+  {
+    "id": "topic-procedure",
+    "name": "Due process & procedure",
+    "nameZh": "程序与正当程序"
+  },
+  {
+    "id": "topic-guidelines",
+    "name": "Guidelines & policies",
+    "nameZh": "指南与政策文件"
+  }
+]

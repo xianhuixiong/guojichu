@@ -1,0 +1,194 @@
+[
+  {
+    "id": "ag-us-doj-atr",
+    "name": "U.S. Department of Justice – Antitrust Division",
+    "nameZh": "美国司法部反垄断司（DOJ Antitrust Division）",
+    "abbreviation": "DOJ ATR",
+    "jurisdiction": "United States",
+    "type": "Government department division",
+    "website": "https://www.justice.gov/atr",
+    "functionsZh": [
+      "联邦反垄断法刑事/民事执法（卡特尔、垄断化、并购等）",
+      "国际反垄断合作与司法互助协调（在法律授权范围内）",
+      "发布指南、政策声明与执法文件"
+    ],
+    "cooperationZh": [
+      "参与OECD、ICN等多边合作机制",
+      "签署多项双边合作协议/备忘录与工作指南"
+    ],
+    "sourceUrl": "https://www.justice.gov/atr",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "ag-us-ftc",
+    "name": "U.S. Federal Trade Commission",
+    "nameZh": "美国联邦贸易委员会（FTC）",
+    "abbreviation": "FTC",
+    "jurisdiction": "United States",
+    "type": "Independent agency",
+    "website": "https://www.ftc.gov/",
+    "functionsZh": [
+      "制止不公平竞争方法（竞争执法）",
+      "消费者保护与反欺诈执法",
+      "就竞争与消费者政策发布指南、规则与研究报告"
+    ],
+    "cooperationZh": [
+      "与各国竞争机构开展双边/多边合作（含执法交流与能力建设）"
+    ],
+    "sourceUrl": "https://www.ftc.gov/",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "ag-eu-ec-dgcomp",
+    "name": "European Commission – Directorate-General for Competition",
+    "nameZh": "欧盟委员会竞争总司（DG COMP）",
+    "abbreviation": "DG COMP",
+    "jurisdiction": "European Union",
+    "type": "Executive body (EU)",
+    "website": "https://competition-policy.ec.europa.eu/index_en",
+    "functionsZh": [
+      "欧盟层面反垄断、并购与国家援助监管（含重大跨境案件）",
+      "与成员国竞争机构形成执法网络（ECN）",
+      "开展国际合作与政策对话"
+    ],
+    "cooperationZh": [
+      "与美国等主要司法辖区有制度化合作安排",
+      "参与OECD、ICN等国际合作机制"
+    ],
+    "sourceUrl": "https://competition-policy.ec.europa.eu/index_en",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "ag-uk-cma",
+    "name": "Competition and Markets Authority",
+    "nameZh": "英国竞争与市场管理局（CMA）",
+    "abbreviation": "CMA",
+    "jurisdiction": "United Kingdom",
+    "type": "Non-ministerial department",
+    "website": "https://www.gov.uk/government/organisations/competition-and-markets-authority",
+    "functionsZh": [
+      "反垄断执法（协议与滥用支配）",
+      "并购控制与市场研究/调查",
+      "竞争倡导与政策建议"
+    ],
+    "cooperationZh": [
+      "与欧盟及主要司法辖区开展执法合作与信息交流（受法律限制）"
+    ],
+    "sourceUrl": "https://www.gov.uk/government/organisations/competition-and-markets-authority",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "ag-jp-jftc",
+    "name": "Japan Fair Trade Commission",
+    "nameZh": "日本公正取引委员会（JFTC）",
+    "abbreviation": "JFTC",
+    "jurisdiction": "Japan",
+    "type": "Independent administrative commission",
+    "website": "https://www.jftc.go.jp/en/",
+    "functionsZh": [
+      "依据《反垄断法》开展卡特尔、滥用等执法",
+      "并购审查与指南发布",
+      "竞争政策研究与国际合作"
+    ],
+    "cooperationZh": [
+      "参与ICN、OECD等合作，推进并购审查协作与经验交流"
+    ],
+    "sourceUrl": "https://www.jftc.go.jp/en/",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "ag-kr-kftc",
+    "name": "Korea Fair Trade Commission",
+    "nameZh": "韩国公平交易委员会（KFTC）",
+    "abbreviation": "KFTC",
+    "jurisdiction": "Republic of Korea",
+    "type": "Central administrative agency",
+    "website": "https://www.ftc.go.kr/eng/index.do",
+    "functionsZh": [
+      "依据MRFTA开展卡特尔、滥用支配与不公正交易执法",
+      "企业集团/经济力集中规制（相关制度）",
+      "竞争政策与指南制定"
+    ],
+    "cooperationZh": [
+      "与多国机构签署合作安排并参与APEC、OECD、ICN等机制"
+    ],
+    "sourceUrl": "https://www.ftc.go.kr/eng/index.do",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "ag-ca-competition-bureau",
+    "name": "Competition Bureau Canada",
+    "nameZh": "加拿大竞争局（Competition Bureau）",
+    "abbreviation": "Competition Bureau",
+    "jurisdiction": "Canada",
+    "type": "Law enforcement agency (within ISED)",
+    "website": "https://competition-bureau.canada.ca/",
+    "functionsZh": [
+      "依据《竞争法》调查刑事卡特尔与可审查行为",
+      "并购审查与市场研究",
+      "竞争倡导与政策沟通"
+    ],
+    "cooperationZh": [
+      "与国际同行开展案件协作与经验交流"
+    ],
+    "sourceUrl": "https://competition-bureau.canada.ca/",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "ag-au-accc",
+    "name": "Australian Competition & Consumer Commission",
+    "nameZh": "澳大利亚竞争与消费者委员会（ACCC）",
+    "abbreviation": "ACCC",
+    "jurisdiction": "Australia",
+    "type": "Independent statutory agency",
+    "website": "https://www.accc.gov.au/",
+    "functionsZh": [
+      "依据《竞争与消费者法》开展竞争与消费者保护执法",
+      "并购审查与市场研究",
+      "行业监管（部分领域）与政策建议"
+    ],
+    "cooperationZh": [
+      "参与APEC、OECD、ICN等合作机制，开展区域合作"
+    ],
+    "sourceUrl": "https://www.accc.gov.au/",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "ag-br-cade",
+    "name": "Administrative Council for Economic Defense (CADE)",
+    "nameZh": "巴西经济防卫行政委员会（CADE）",
+    "abbreviation": "CADE",
+    "jurisdiction": "Brazil",
+    "type": "Competition authority",
+    "website": "https://www.gov.br/cade/en",
+    "functionsZh": [
+      "经营者集中审查（并购控制）",
+      "调查与裁决反竞争行为并实施制裁",
+      "推进竞争倡导与国际合作"
+    ],
+    "cooperationZh": [
+      "参与国际组织与双边合作，开展能力建设与经验交流"
+    ],
+    "sourceUrl": "https://www.gov.br/cade/en",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "ag-in-cci",
+    "name": "Competition Commission of India",
+    "nameZh": "印度竞争委员会（CCI）",
+    "abbreviation": "CCI",
+    "jurisdiction": "India",
+    "type": "Statutory body",
+    "website": "https://cci.gov.in/",
+    "functionsZh": [
+      "调查并裁决反竞争协议、滥用支配等案件",
+      "规制企业合并（combinations）并开展审查",
+      "开展竞争倡导与政策研究"
+    ],
+    "cooperationZh": [
+      "参与多边机制并与他国机构签署合作文件"
+    ],
+    "sourceUrl": "https://cci.gov.in/",
+    "updatedAt": "2026-01-12"
+  }
+]

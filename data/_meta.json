@@ -1,0 +1,10 @@
+{
+  "datasetName": "Antitrust International Cooperation Database (Demo)",
+  "datasetNameZh": "反垄断国际交流合作数据库（演示版）",
+  "version": "1.0.0",
+  "generatedOn": "2026-01-12",
+  "notes": [
+    "This is a demonstration dataset for UI/feature showcase only.",
+    "Records contain publicly available metadata and short summaries; full texts remain at their original sources."
+  ]
+}

@@ -1,0 +1,197 @@
+[
+  {
+    "id": "dyn-oecd-competition-trends-2015-2024",
+    "date": "2025-12-01",
+    "title": "A Decade of OECD Competition Trends, Data and Insights (2015–2024)",
+    "titleZh": "《OECD竞争趋势十年回顾：数据与洞见（2015–2024）》",
+    "type": "Report",
+    "publisher": "OECD",
+    "jurisdictionOrOrg": "OECD",
+    "summaryZh": "汇集多司法辖区执法统计数据，回顾2015–2024年竞争执法与并购审查趋势，为跨境合作与政策评估提供数据支撑。",
+    "sourceUrl": "https://www.oecd.org/en/publications/a-decade-of-oecd-competition-trends-data-and-insights_05021ff2-en.html",
+    "tags": [
+      "OECD",
+      "statistics",
+      "enforcement trends",
+      "international cooperation"
+    ],
+    "related": {
+      "organizations": [
+        "org-oecd-competition"
+      ],
+      "cases": [],
+      "laws": []
+    },
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "dyn-us-2023-merger-guidelines",
+    "date": "2023-12-18",
+    "title": "2023 Merger Guidelines (DOJ & FTC)",
+    "titleZh": "《2023年并购指南》（美国司法部/联邦贸易委员会）",
+    "type": "Guidelines / Policy",
+    "publisher": "U.S. DOJ & FTC",
+    "jurisdictionOrOrg": "United States",
+    "summaryZh": "概述美国反垄断机构在并购审查中常用的分析框架与考量因素，为并购交易的竞争影响评估提供政策参考。",
+    "sourceUrl": "https://www.justice.gov/atr/2023-merger-guidelines",
+    "tags": [
+      "US",
+      "merger control",
+      "guidelines"
+    ],
+    "related": {
+      "organizations": [],
+      "cases": [],
+      "laws": [
+        "law-us-clayton-act-1914",
+        "law-us-sherman-act-1890"
+      ]
+    },
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "dyn-unctad-competition-key-moves-2025",
+    "date": "2025-07-11",
+    "title": "Competition and consumer protection: Key moves to watch for in the next five years",
+    "titleZh": "《未来五年竞争与消费者保护：关键趋势观察》",
+    "type": "Policy commentary / event background",
+    "publisher": "UNCTAD / partners",
+    "jurisdictionOrOrg": "UNCTAD",
+    "summaryZh": "围绕数字市场、可持续发展等议题，梳理竞争与消费者政策未来五年的重点趋势与政策动向（用于动态监测栏目示例）。",
+    "sourceUrl": "https://www.consumersinternational.org/news-resources/news/competition-and-consumer-protection-key-moves-to-watch-for-in-the-next-five-years/",
+    "tags": [
+      "UNCTAD",
+      "policy trends",
+      "digital economy"
+    ],
+    "related": {
+      "organizations": [
+        "org-unctad-competition"
+      ],
+      "cases": [],
+      "laws": []
+    },
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "dyn-uk-eu-competition-cooperation-2024",
+    "date": "2024-10-29",
+    "title": "UK–EU Competition Cooperation Agreement – technical negotiations concluded",
+    "titleZh": "英欧《竞争合作协定》技术谈判完成（框架合作动态）",
+    "type": "International cooperation update",
+    "publisher": "UK Government / European Commission (announcement)",
+    "jurisdictionOrOrg": "UK / EU",
+    "summaryZh": "英欧宣布完成竞争合作协定技术谈判，旨在为跨境反垄断与并购案件提供更紧密的沟通协作框架（待相关程序完成后生效）。",
+    "sourceUrl": "https://www.gov.uk/government/news/new-uk-eu-competition-cooperation-agreement",
+    "tags": [
+      "UK",
+      "EU",
+      "cooperation agreement",
+      "investigation coordination"
+    ],
+    "related": {
+      "organizations": [],
+      "cases": [],
+      "laws": []
+    },
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "dyn-us-international-enforcement-guidelines-2017",
+    "date": "2017-01-13",
+    "title": "Antitrust Guidelines for International Enforcement and Cooperation",
+    "titleZh": "《国际执法与合作反垄断指南》（美国司法部/FTC）",
+    "type": "Guidelines / Policy",
+    "publisher": "U.S. DOJ & FTC",
+    "jurisdictionOrOrg": "United States",
+    "summaryZh": "说明美国反垄断法对涉外商业活动的适用与国际合作原则，为跨境案件协作、证据与信息交流提供政策层面指引。",
+    "sourceUrl": "https://www.justice.gov/atr/internationalguidelines/dl",
+    "tags": [
+      "US",
+      "international cooperation",
+      "guidelines"
+    ],
+    "related": {
+      "organizations": [],
+      "cases": [],
+      "laws": [
+        "law-us-sherman-act-1890",
+        "law-us-clayton-act-1914"
+      ]
+    },
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "dyn-us-workers-guidelines-2025",
+    "date": "2025-01-16",
+    "title": "Antitrust Guidelines for Business Activities Affecting Workers",
+    "titleZh": "《影响劳动者的商业活动反垄断指南》（美国司法部/FTC）",
+    "type": "Guidelines / Policy",
+    "publisher": "U.S. DOJ & FTC",
+    "jurisdictionOrOrg": "United States",
+    "summaryZh": "聚焦不竞争条款、薪酬合谋等涉及劳动市场的反垄断风险，体现劳动市场竞争执法关注度上升（用于动态与专题栏目示例）。",
+    "sourceUrl": "https://www.justice.gov/atr/guidelines-and-policy-statements-0",
+    "tags": [
+      "US",
+      "labor markets",
+      "guidelines"
+    ],
+    "related": {
+      "organizations": [],
+      "cases": [],
+      "laws": [
+        "law-us-sherman-act-1890"
+      ]
+    },
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "dyn-icn-operational-framework-2025",
+    "date": "2025-06-01",
+    "title": "ICN operational framework and events (annex materials)",
+    "titleZh": "ICN运作框架与活动安排（附件材料示例）",
+    "type": "International organization materials",
+    "publisher": "ICN",
+    "jurisdictionOrOrg": "ICN",
+    "summaryZh": "用于展示国际组织材料栏目：包含ICN活动与工作组信息，便于跟踪工作组成果与年度会议安排。",
+    "sourceUrl": "https://www.internationalcompetitionnetwork.org/wp-content/uploads/2025/06/Annex-B-ICN-Events.pdf",
+    "tags": [
+      "ICN",
+      "working groups",
+      "events"
+    ],
+    "related": {
+      "organizations": [
+        "org-icn"
+      ],
+      "cases": [],
+      "laws": []
+    },
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "dyn-kftc-laws-update-2024-07-04",
+    "date": "2024-07-04",
+    "title": "KFTC – English texts of Competition Laws (MRFTA and Enforcement Decree) updated",
+    "titleZh": "韩国KFTC公布/更新竞争法律英文文本（示例）",
+    "type": "Legal text update",
+    "publisher": "KFTC",
+    "jurisdictionOrOrg": "Republic of Korea",
+    "summaryZh": "用于展示域外法律法规动态更新：KFTC网站发布/更新MRFTA及相关执行令英文文件列表（示例）。",
+    "sourceUrl": "https://www.ftc.go.kr/eng/selectBbsNttList.do?bordCd=841&key=569",
+    "tags": [
+      "Korea",
+      "MRFTA",
+      "English text",
+      "update"
+    ],
+    "related": {
+      "organizations": [],
+      "cases": [],
+      "laws": [
+        "law-kr-mrfta"
+      ]
+    },
+    "updatedAt": "2026-01-12"
+  }
+]

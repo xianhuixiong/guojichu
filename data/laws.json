@@ -1,0 +1,296 @@
+[
+  {
+    "id": "law-us-sherman-act-1890",
+    "jurisdiction": "United States",
+    "title": "Sherman Antitrust Act",
+    "titleZh": "《谢尔曼反托拉斯法》（1890）",
+    "citation": "15 U.S.C. §§ 1–7",
+    "enactedDate": "1890-07-02",
+    "scopeZh": "禁止垄断协议、限制竞争的合谋与垄断化行为，构成美国反垄断法律体系的基础性法律。",
+    "keyTopics": [
+      "Cartels",
+      "Monopolization",
+      "Conspiracy in restraint of trade"
+    ],
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/COMPS-713/pdf/COMPS-713.pdf",
+    "attachments": [],
+    "translationStatus": "N/A (English original)",
+    "summaryZh": "规定核心实体规则（尤其是第1、2条），并为刑事/民事执法与救济提供法律基础。",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "law-us-clayton-act-1914",
+    "jurisdiction": "United States",
+    "title": "Clayton Act",
+    "titleZh": "《克莱顿法》（1914）",
+    "citation": "15 U.S.C. §§ 12–27; 29 U.S.C. §§ 52–53",
+    "enactedDate": "1914-10-15",
+    "scopeZh": "补充谢尔曼法，针对特定类型的排他与并购等行为设定更具体的禁止或限制规则。",
+    "keyTopics": [
+      "Price discrimination",
+      "Exclusive dealing & tying",
+      "Mergers",
+      "Interlocking directorates"
+    ],
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/COMPS-3049/pdf/COMPS-3049.pdf",
+    "attachments": [],
+    "translationStatus": "N/A (English original)",
+    "summaryZh": "强调在竞争受损“萌芽阶段”即可介入（incipiency），并构成并购审查的重要法源之一。",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "law-us-ftc-act-1914",
+    "jurisdiction": "United States",
+    "title": "Federal Trade Commission Act",
+    "titleZh": "《联邦贸易委员会法》（1914）",
+    "citation": "15 U.S.C. §§ 41–58",
+    "enactedDate": "1914-09-26",
+    "scopeZh": "设立FTC，并授权其制止“不公平竞争方法”等行为；与司法部共同构成美国反垄断执法体系。",
+    "keyTopics": [
+      "Unfair methods of competition",
+      "FTC powers",
+      "Consumer protection"
+    ],
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/COMPS-388/pdf/COMPS-388.pdf",
+    "attachments": [
+      {
+        "label": "FTC statute page",
+        "url": "https://www.ftc.gov/legal-library/browse/statutes/federal-trade-commission-act"
+      }
+    ],
+    "translationStatus": "N/A (English original)",
+    "summaryZh": "为行政执法与规则制定提供基础，竞争执法与消费者保护功能并存。",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "law-eu-tfeu-101-102",
+    "jurisdiction": "European Union",
+    "title": "TFEU Articles 101 & 102",
+    "titleZh": "《欧盟运行条约（TFEU）》第101条与第102条",
+    "citation": "TFEU art. 101–102",
+    "enactedDate": "1957-03-25",
+    "scopeZh": "第101条禁止限制竞争协议；第102条禁止滥用市场支配地位，是欧盟反垄断执法的核心实体规则。",
+    "keyTopics": [
+      "Anticompetitive agreements",
+      "Abuse of dominance"
+    ],
+    "sourceUrl": "https://eur-lex.europa.eu/eli/treaty/tfeu/art_101/oj",
+    "attachments": [
+      {
+        "label": "Article 102 (ELI)",
+        "url": "https://eur-lex.europa.eu/eli/treaty/tfeu/art_102/oj"
+      }
+    ],
+    "translationStatus": "N/A (multilingual official texts)",
+    "summaryZh": "与欧盟委员会及成员国竞争机构执法机制共同构成EU竞争法框架。",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "law-eu-merger-reg-139-2004",
+    "jurisdiction": "European Union",
+    "title": "EU Merger Regulation (EC) No 139/2004",
+    "titleZh": "《欧盟并购条例》（EC）No 139/2004",
+    "citation": "Regulation (EC) No 139/2004",
+    "enactedDate": "2004-01-20",
+    "scopeZh": "规定欧盟层面经营者集中（并购）审查的管辖、程序与实体标准（显著妨碍有效竞争 SIEC）。",
+    "keyTopics": [
+      "Merger control",
+      "Jurisdiction thresholds",
+      "SIEC test"
+    ],
+    "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2004/139/oj",
+    "attachments": [],
+    "translationStatus": "N/A (multilingual official texts)",
+    "summaryZh": "在“共同体维度”交易中由欧盟委员会负责集中审查。",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "law-uk-competition-act-1998",
+    "jurisdiction": "United Kingdom",
+    "title": "Competition Act 1998",
+    "titleZh": "《英国竞争法》（Competition Act 1998）",
+    "citation": "1998 c.41",
+    "enactedDate": "1998-11-09",
+    "scopeZh": "确立英国反垄断实体规则（相当于禁止卡特尔/限制竞争协议与滥用支配地位）及执法机制。",
+    "keyTopics": [
+      "Chapter I prohibition",
+      "Chapter II prohibition",
+      "Investigatory powers"
+    ],
+    "sourceUrl": "https://www.legislation.gov.uk/ukpga/1998/41/contents",
+    "attachments": [],
+    "translationStatus": "N/A (English original)",
+    "summaryZh": "与CMA及部门监管机构的执法体系相衔接。",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "law-uk-enterprise-act-2002-part3",
+    "jurisdiction": "United Kingdom",
+    "title": "Enterprise Act 2002 (Part 3 – Mergers)",
+    "titleZh": "《英国企业法》（Enterprise Act 2002）第3部分：并购控制",
+    "citation": "2002 c.40 (Part 3)",
+    "enactedDate": "2002-11-07",
+    "scopeZh": "规定英国并购控制制度的核心条款（管辖、程序、补救措施与公共利益考量等）。",
+    "keyTopics": [
+      "Merger control",
+      "Jurisdiction & procedure",
+      "Remedies"
+    ],
+    "sourceUrl": "https://www.legislation.gov.uk/ukpga/2002/40/part/3",
+    "attachments": [
+      {
+        "label": "GOV.UK CMA mergers guidance",
+        "url": "https://www.gov.uk/government/publications/mergers-guidance-on-the-cmas-jurisdiction-and-procedure"
+      }
+    ],
+    "translationStatus": "N/A (English original)",
+    "summaryZh": "CMA对符合标准的交易进行竞争影响评估并可附加补救或禁止。",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "law-jp-ama",
+    "jurisdiction": "Japan",
+    "title": "Act on Prohibition of Private Monopolization and Maintenance of Fair Trade (Antimonopoly Act)",
+    "titleZh": "《反垄断法》（日本《禁止私的垄断及确保公正交易法》）",
+    "citation": "Act No. 54 of 1947",
+    "enactedDate": "1947-04-14",
+    "scopeZh": "禁止私的垄断、不当限制交易与不公正交易方法，并对合并、股份取得等企业结合行为设定规则。",
+    "keyTopics": [
+      "Unreasonable restraint of trade",
+      "Unfair trade practices",
+      "Merger review"
+    ],
+    "sourceUrl": "https://www.jftc.go.jp/en/legislation_gls/amended_ama09/index.html",
+    "attachments": [
+      {
+        "label": "Japanese Law Translation (full text)",
+        "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/1929/en"
+      }
+    ],
+    "translationStatus": "Official English available",
+    "summaryZh": "以JFTC为主要执法机构，配套发布多类指南与政策文件。",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "law-kr-mrfta",
+    "jurisdiction": "Republic of Korea",
+    "title": "Monopoly Regulation and Fair Trade Act (MRFTA)",
+    "titleZh": "《垄断规制及公正交易法》（韩国MRFTA）",
+    "citation": "Act (as amended)",
+    "enactedDate": "1980-12-31",
+    "scopeZh": "规制市场支配地位滥用、卡特尔、不公正交易行为与企业集团相关规则，促进公平自由竞争。",
+    "keyTopics": [
+      "Market dominance abuse",
+      "Cartels",
+      "Unfair trade practices",
+      "Economic concentration"
+    ],
+    "sourceUrl": "https://law.go.kr/LSW/lsInfoP.do?chrClsCd=010203&lsiSeq=124077&urlMode=engLsInfoR&viewCls=engLsInfoR",
+    "attachments": [
+      {
+        "label": "KLRI English viewer",
+        "url": "https://elaw.klri.re.kr/eng_mobile/viewer.do?hseq=61424&key=38&type=sogan"
+      }
+    ],
+    "translationStatus": "Official English available",
+    "summaryZh": "韩国公平交易委员会（KFTC）依据该法开展反垄断与公平交易执法。",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "law-ca-competition-act",
+    "jurisdiction": "Canada",
+    "title": "Competition Act",
+    "titleZh": "《加拿大竞争法》（Competition Act）",
+    "citation": "R.S.C., 1985, c. C-34",
+    "enactedDate": "1985-01-01",
+    "scopeZh": "规定加拿大竞争执法框架，包括刑事卡特尔、民事可审查行为、并购审查等。",
+    "keyTopics": [
+      "Cartels",
+      "Abuse of dominance",
+      "Merger review",
+      "Deceptive marketing"
+    ],
+    "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-34/",
+    "attachments": [
+      {
+        "label": "Full text (HTML)",
+        "url": "https://laws-lois.justice.gc.ca/eng/acts/C-34/FullText.html"
+      }
+    ],
+    "translationStatus": "Official bilingual texts (EN/FR)",
+    "summaryZh": "由加拿大竞争局（Competition Bureau）调查，并可在竞争法庭等程序中推进救济。",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "law-au-cca-2010",
+    "jurisdiction": "Australia",
+    "title": "Competition and Consumer Act 2010",
+    "titleZh": "《澳大利亚竞争与消费者法》（2010）",
+    "citation": "Act No. 51 of 2010",
+    "enactedDate": "2010-04-01",
+    "scopeZh": "澳大利亚竞争法与消费者保护的综合性立法框架，包含限制竞争协议、滥用市场势力、并购与消费者法等。",
+    "keyTopics": [
+      "Cartels",
+      "Misuse of market power",
+      "Mergers",
+      "Consumer protection"
+    ],
+    "sourceUrl": "https://www.legislation.gov.au/Series/C2004A00109",
+    "attachments": [],
+    "translationStatus": "English original",
+    "summaryZh": "ACCC为主要执法机构，竞争与消费者保护并行。",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "law-br-law-12529-2011",
+    "jurisdiction": "Brazil",
+    "title": "Law No. 12,529 of November 30, 2011 (Brazilian Competition Act)",
+    "titleZh": "巴西《竞争法》（Law No. 12,529/2011）",
+    "citation": "Law No. 12,529/2011",
+    "enactedDate": "2011-11-30",
+    "scopeZh": "构建巴西竞争保护体系，规定经营者集中审查、反垄断调查与制裁等制度。",
+    "keyTopics": [
+      "Merger control",
+      "Administrative enforcement",
+      "Sanctions"
+    ],
+    "sourceUrl": "https://cdn.cade.gov.br/portal-ingles/topics/legislation/laws/LAW%20N%C2%BA%2012529%202011%20%28English%20version%20from%2018%2005%202012%29.pdf",
+    "attachments": [
+      {
+        "label": "WIPO Lex record",
+        "url": "https://www.wipo.int/wipolex/en/legislation/details/17631"
+      }
+    ],
+    "translationStatus": "English translation available",
+    "summaryZh": "CADE为核心执法机构（含审查并购、调查垄断行为）。",
+    "updatedAt": "2026-01-12"
+  },
+  {
+    "id": "law-in-competition-act-2002",
+    "jurisdiction": "India",
+    "title": "The Competition Act, 2002 (Act No. 12 of 2003)",
+    "titleZh": "印度《竞争法》（Competition Act, 2002）",
+    "citation": "Act No. 12 of 2003",
+    "enactedDate": "2003-01-13",
+    "scopeZh": "禁止反竞争协议、滥用支配地位并规制企业合并（combinations），并设立印度竞争委员会（CCI）。",
+    "keyTopics": [
+      "Anticompetitive agreements",
+      "Abuse of dominance",
+      "Combinations (merger)"
+    ],
+    "sourceUrl": "https://www.indiacode.nic.in/handle/123456789/2010?sam_handle=123456789%2F1362",
+    "attachments": [
+      {
+        "label": "India Code PDF",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/2010/7/A2003-12.pdf"
+      },
+      {
+        "label": "CCI PDF (English)",
+        "url": "https://cci.gov.in/images/legalframeworkact/en/the-competition-act-20021652103427.pdf"
+      }
+    ],
+    "translationStatus": "Official English available",
+    "summaryZh": "CCI负责调查与裁决相关事项，并承担竞争倡导职责。",
+    "updatedAt": "2026-01-12"
+  }
+]
